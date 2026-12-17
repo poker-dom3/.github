@@ -1,15 +1,10 @@
-<div align=“center”>
+<div align="center">
   <h1>Игровая платформа Покердом — Официальный Сайт | Зеркало на сегодня</h1>
 
-  <a href=“pdlinkfortyseven.xyz/click/…/mainpdgit?promocode=pd2026 (https://pdlinkfortyseven.xyz/click/6aa00a686bcc63386c41a1e4/4910/14330/yandex/mm/github/mainpdgit?promocode=pd2026)”
-     style=“background-color: 2EA44F_1; color: white; padding: 14px 28px; text-decoration: none; border-radius: 6px; font-weight: bold; font-size: 18px; display: inline-block; margin: 10px; border: 1px solid rgba(27, 31, 35, 0.15);“>
-    🔗 Официальный Сайт Покер Дом
-  </a>
-
-  <a href=“pdlinkfortyseven.xyz/click/…/mainpdgit?promocode=pd2026 (https://pdlinkfortyseven.xyz/click/6aa00a686bcc63386c41a1e4/4910/14330/yandex/mm/github/mainpdgit?promocode=pd2026)”
-     style=“background-color: 0366D6_1; color: white; padding: 14px 28px; text-decoration: none; border-radius: 6px; font-weight: bold; font-size: 18px; display: inline-block; margin: 10px; border: 1px solid rgba(27, 31, 35, 0.15);“>
-    📱 Актуальный Доступ к Покердому
-  </a>
+  <a href="https://pdlinkfortyseven.xyz/click/6aa00a686bcc63386c41a1e4/4910/14330/yandex/mm/github/mainpdgit?promocode=pd2026">🔗 Официальный Сайт Покер Дом</a>
+  <br>
+  <a href="https://pdlinkfortyseven.xyz/click/6aa00a686bcc63386c41a1e4/4910/14330/yandex/mm/github/mainpdgit?promocode=pd2026">📱 Актуальный Доступ к Покердому</a>
+</div>
 
 <hr>
 
